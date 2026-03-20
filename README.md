@@ -1,6 +1,6 @@
 # AI Fairness Implementation Playbook
 
-> Demonstrating system-level AI fairness governance and regulatory implementation.
+![Demonstrating system-level AI fairness governance and regulatory implementation.](images/arch_fairness.png) 
 
 ## Problem statement
 
