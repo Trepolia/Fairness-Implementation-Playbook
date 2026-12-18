@@ -119,7 +119,7 @@ The toolkit provides a comprehensive set of deliverables, including:
 
 Before implementing the specialized strategies in this cookbook, the following foundational elements must be in place:
 
-- Completion of Foundational Modules: Teams should have already implemented the [Fair AI Scrum](/fair-AI-scrum-toolkit.md) (for team-level practices) and the [Organizational Governance Framework](/organizational-integration-toolkit.md) (for accountability and policy).
+- Completion of Foundational Modules: Teams should have already implemented the [Fair AI Scrum](./fair-ai-scrum-toolkit.md) (for team-level practices) and the [Organizational Governance Framework](./organizational-integration-toolkit.md) (for accountability and policy).
 - Access to Domain Expertise: Because advanced architectures often involve complex social contexts (e.g., admissions, healthcare), access to domain experts is required to validate outputs and define what constitutes "fair" behavior in specific applications.
 - Computational and Resource Readiness: Specialized interventions—such as adversarial debiasing or multi-objective fine-tuning—typically require extended training time (often 1.2x to 2x standard training) and specialized explainability tools for deep network inspection.
 - Red-Teaming Capacity: For generative and emergent systems, the organization must have the capacity for adversarial testing (red-teaming) to identify vulnerabilities that standard metrics might miss.
@@ -233,9 +233,9 @@ Rather than treating deep networks as black boxes, successful implementation req
 1. Architecture-Specific Intervention: Tailor fairness strategies to the unique characteristics of the model (e.g., prompt engineering for LLMs or exposure management for Recommenders) rather than using one-size-fits-all solutions.
 2. Progressive Fairness Training: Begin with standard task optimization to establish a strong foundation, then gradually introduce fairness components like gradient-based optimization or dynamic loss weighting.
 3. Representation Probing: Before deployment, conduct probing to ensure that protected attributes cannot be easily predicted from the model's learned representations.
-4. Layer-Specific Analysis: Regularly examine how bias evolves through model layers, as interventions targeting specific layers where bias amplifies produce 27% better outcomes than uniform approaches.
+4. Layer-Specific Analysis: Regularly examine how bias evolves through model layers, as interventions targeting specific layers where bias amplifies tend to outperform uniform approaches.
 
-Expected Outcome: Using this framework, organizations can create models that maintain high predictive performance (typically 95% or more of a non-fair baseline) while significantly reducing demographic disparities.
+Expected Outcome: Using this framework, organizations can aim to keep predictive performance close to the non-fair baseline (set an explicit tolerance, e.g. ≥95%) while reducing demographic disparities.
 
 Standard fairness interventions often falter in deep learning because these models do not merely optimize decision boundaries; they use dynamic representation learning to transform input features into latent spaces. This transformation can implicitly encode protected attributes through subtle patterns—such as socioeconomic status appearing in essay language—even when those attributes are explicitly excluded. The following patterns provide a blueprint for addressing bias at this representation level.
 
@@ -271,7 +271,7 @@ The goal is to maximize the predictor's performance while minimizing the adversa
 
 > - Loss Function: $L_{Total} = L_{Task} - \lambda \cdot L_{Adversary}$ (where $\lambda$ balances fairness and performance).
 > - Optimization: Use gradient projection or reversal to ensure the encoder updates improve task accuracy while actively removing demographic information.
-> - Target: Focus on the representation layer rather than the output layer for 34% better demographic parity.
+> - Target: Focus on the representation layer rather than the output layer, which often yields better demographic parity.
 
 ---
 
@@ -353,7 +353,7 @@ This method ensures counterfactual consistency, where the system's "understandin
 
 ### Implementation Considerations and Metrics
 
-These architecture-specific interventions outperform generic approaches by 47% in deep learning contexts. To validate success, the following thresholds are recommended:
+Architecture-specific interventions are generally more effective than generic, model-agnostic fixes in deep learning contexts. To validate success, the following thresholds are recommended:
 
 - Intersectional Evaluation: Test model performance across demographic combinations (e.g., Race × Gender) rather than just independent attributes.
 - Attribution Equity: Ensure the model's attention mechanisms focus on the same features (e.g., academic achievements) regardless of the applicant's demographic group, with a target difference below 15%.
@@ -383,7 +383,7 @@ III. Implementation Notes for Gradient Optimization
 
 Teams should be mindful of technical challenges that unique deep learning architectures present.
 
-- Target Specific Layers: Interventions are most effective when they target the representation layer or specific layers where bias is known to amplify, rather than treating the network as a monolith. Targeted approaches have been shown to produce 27% better fairness outcomes.
+- Target Specific Layers: Interventions are most effective when they target the representation layer or specific layers where bias is known to amplify, rather than treating the network as a monolith. Targeted approaches tend to produce better fairness outcomes.
 - Manage Gradient Conflicts: Fairness and accuracy objectives can create competing gradients that prevent convergence. Implement gradient projection techniques to ensure updates improve both objectives or prevent fairness improvements from catastrophically oscillating with accuracy.
 - Adversarial Stability: Prevent training instability or "mode collapse" by carefully sizing the adversarial head, employing learning rate scheduling, and using alternating training strategies where the predictor and adversary update in turns.
 - Resource Allocation: Budget for 1.2x to 2x standard training time due to the added computational overhead of auxiliary loss components and extended validation steps.
@@ -443,8 +443,8 @@ The following framework guides the selection of base algorithms based on the spe
 
 In domains such as education (e.g., course recommendations) or hiring, the following architecture-specific "recipes" are recommended:
 
-- For Provider-Side Equity: Use architectures that support amortized fairness ranking. This ensures that over time, different item providers (like academic departments or diverse instructors) receive visibility proportional to their representation, reducing exposure disparities by up to 79%.
-- For Long-Term Sustainability: Implement feedback-aware architectures that use dynamic popularity discounting. This prevents popular items from dominating the system and has been shown to reduce content homogenization by 63%.
+- For Provider-Side Equity: Use architectures that support amortized fairness ranking. This ensures that over time, different item providers (like academic departments or diverse instructors) receive visibility proportional to their representation, reducing exposure disparities.
+- For Long-Term Sustainability: Implement feedback-aware architectures that use dynamic popularity discounting. This prevents popular items from dominating the system and helps reduce content homogenization.
 - For Personalized Discovery: Select models that allow for controllable diversity parameters. This enables the system to adjust exploration rates based on user context—for example, giving broader recommendations to first-year students while providing more focused suggestions to seniors.
 
 ---
@@ -528,7 +528,7 @@ Logic Template:
 > - Optimization Objective: 
 >     - Maximize $\sum S_{rel}$ (Total Relevance).
 >     - Subject to: $\sum (W_p \cdot G_{i}) \approx T_{i}$ (The sum of exposure weights for group $i$ must meet the target $T$ for that group).
-> - Outcome: Research indicates this approach can reduce exposure disparities by 79% while maintaining 94% of personalization benefits.
+> - Outcome: This approach can reduce exposure disparities while retaining most personalization benefits; measure both against your baseline.
 
 ---
 
@@ -550,7 +550,7 @@ To validate the success of these exposure patterns, teams should aim for the fol
 - Exposure Equity: Maintain visibility differences across provider demographics within 15% of their representation ratios.
 - Relevance Retention: Ensure the fair system retains at least 90% of the personalization performance of the non-fair baseline.
 - Diversity Improvement: Achieve a minimum 30% increase in content category coverage compared to pure-relevance models.
-- User Satisfaction: In personalized fairness settings, user satisfaction should ideally be 37% higher than when using rigid, one-size-fits-all constraints.
+- User Satisfaction: In personalized fairness settings, user satisfaction should be higher than when using rigid, one-size-fits-all constraints.
 
 ### Feedback Loops
 
@@ -565,7 +565,7 @@ Standard algorithms often collapse into pure popularity reinforcement because th
 1. Dynamic Popularity Discounting
 Popularity bias occurs when already-visible items receive more clicks, which the system then interprets as higher relevance, leading to even more visibility.
    - Design Pattern: Apply a dynamic popularity discount to recommendation scores.
-   - Implementation Note: As an item’s exposure increases, its score is adjusted downward by a specific factor to prevent "runaway" popularity effects. Research indicates that explicitly modeling these dynamics can reduce content homogenization by 63%.
+   - Implementation Note: As an item’s exposure increases, its score is adjusted downward by a specific factor to prevent "runaway" popularity effects. Explicitly modeling these dynamics helps reduce content homogenization.
 1. Strategic Diversity Injection
 To prevent the narrowing of user horizons, systems must proactively ensure the visibility of diverse content categories regardless of historical performance.
    - Design Pattern: Implement diversity requirements or controllable diversity parameters that inject representation from different content categories into the final ranking,.
@@ -583,8 +583,8 @@ Expected Outcomes of These Strategies
 
 Implementing these feedback management patterns typically yields the following improvements:
 
-- Bias Reduction: Feedback-aware architectures have been shown to reduce bias amplification by 67% compared to standard approaches.
-- Improved Cold-Start Performance: Actively managing exposure for new content can improve its visibility and performance by up to 43%.
+- Bias Reduction: Feedback-aware architectures can reduce bias amplification compared to standard approaches.
+- Improved Cold-Start Performance: Actively managing exposure for new content can improve its visibility and performance.
 - Sustainable Ecosystem Health: By preventing the "rich-get-richer" effect, these strategies stabilize representation for smaller providers (e.g., smaller academic departments) and niche content creators,.
 - User Satisfaction: Users generally respond positively to increased discovery when it is balanced with core relevance, often leading to improved long-term trust in the system.
 
@@ -662,7 +662,7 @@ These technical approaches integrate fairness directly into the model's learning
 - Multi-objective Fine-tuning: Use a composite loss function that balances standard task performance with explicit fairness metrics, preventing the model from optimizing for accuracy at the expense of equity.
 - Bias-targeted Adapters: Utilize small, trainable adapter modules inserted between frozen pre-trained layers. These modules can be specifically trained to address identified bias patterns while preserving the general capabilities of the foundation model.
 - Preference Optimization: Design optimization objectives that incorporate explicit fairness criteria, ensuring the model's "preferred" outputs are those that demonstrate counterfactual consistency,.
-- Domain-Adaptive Fine-tuning: For specialized applications (legal, medical, or educational), applying fairness-focused domain adaptation can reduce demographic bias by up to 67%.
+- Domain-Adaptive Fine-tuning: For specialized applications (legal, medical, or educational), applying fairness-focused domain adaptation can reduce demographic bias.
 
 ### Implementation Strategies for Fairness Goals
 
@@ -692,7 +692,7 @@ LLM emergent behaviors with fairness implications include:
 - Jailbreaking Vulnerability: Susceptibility to adversarial prompts that bypass safety measures
 - Hallucination: Generation of plausible-sounding but false information with potential disparate impacts
 
-Implementing safety guardrails for Large Language Models (LLMs) requires a multi-layered approach that moves beyond traditional classification metrics to address the unique challenges of emergent behaviors and generative capabilities. Research indicates that structured safety guardrails can reduce harmful emergent behaviors by as much as 82%.
+Implementing safety guardrails for Large Language Models (LLMs) requires a multi-layered approach that moves beyond traditional classification metrics to address the unique challenges of emergent behaviors and generative capabilities. Structured, layered safety guardrails substantially reduce harmful emergent behaviors.
 
 1. Guardrail Architectures: Layered Interventions
 
@@ -827,17 +827,17 @@ This framework guides the selection of base architectures based on their ability
 
 Vision models create unique challenges because hierarchical feature extraction can encode protected attributes even when they are not the target task,. 
 - Recommendation: Select architectures where adversarial techniques can be applied to remove protected attributes directly from visual representations. 
-- Insight: Interventions targeting visual representation layers have been shown to improve demographic parity by 41% compared to simple output-focused corrections.
+- Insight: Interventions targeting visual representation layers often improve demographic parity more than simple output-focused corrections.
 
 #### 2. Implement Adaptive, Confidence-Weighted Fusion
 In multi-modal systems, bias often emerges specifically at fusion points where modalities interact,.
 - Recommendation: Use confidence-weighted modality integration rather than fixed weights. This allows the system to reduce the influence of a modality (e.g., video) if environmental factors like poor lighting make that channel less reliable or more prone to bias.
-- Insight: Adaptive fusion architectures with explicit fairness constraints can reduce demographic disparities by 63% compared to traditional fixed-weight approaches.
+- Insight: Adaptive fusion architectures with explicit fairness constraints can reduce demographic disparities compared to fixed-weight approaches.
 
 #### 3. Mandate Modality-Specific Fairness Components
 Generic fairness interventions are often ineffective because bias patterns differ across modalities (text vs. vision vs. audio).
 - Recommendation: Choose "Fairness-by-Design" architectures that support modality-specific components for each input type.
-- Insight: Modality-specific interventions have been shown to outperform generic approaches by 53% in vision-language systems.
+- Insight: Modality-specific interventions tend to outperform generic approaches in vision-language systems.
 
 #### 4. Integrate Environmental Normalization Layers
 Capture conditions—such as lighting and camera settings—frequently correlate with demographic factors, leading to "environmental context disparities",.
@@ -851,7 +851,7 @@ A "fairness-friendly" architecture should be capable of meeting these validated 
 - Attribution Consistency: Saliency maps and model explanations should remain 85% consistent across different demographic groups.
   
 
-Addressing bias in visual representation learning is critical because vision models process pixels through hierarchical feature extraction that can encode, amplify, or obscure demographic attributes in ways that traditional text or tabular models do not. Research indicates that fairness interventions targeting these visual representation layers can improve demographic parity by 41% compared to simple output-focused corrections.
+Addressing bias in visual representation learning is critical because vision models process pixels through hierarchical feature extraction that can encode, amplify, or obscure demographic attributes in ways that traditional text or tabular models do not. Fairness interventions targeting these visual representation layers often improve demographic parity more than simple output-focused corrections.
 
 The following patterns provide a structured approach to implementing fairness within the visual feature extraction pipeline.
 
@@ -961,7 +961,7 @@ Validation Targets: Agreement ≥ 0.92; Bias Migration ≤ 1%.
 
 ----------
 
-The Multi-Modal Fusion Strategy Playbook establishes guidelines for integrating diverse data streams—such as text, vision, and audio—while preventing the emergence of novel bias patterns at fusion points. Research indicates that addressing these cross-modal interactions directly can reduce demographic disparities by 37% compared to treating each modality in isolation.
+The Multi-Modal Fusion Strategy Playbook establishes guidelines for integrating diverse data streams—such as text, vision, and audio—while preventing the emergence of novel bias patterns at fusion points. Addressing these cross-modal interactions directly can reduce demographic disparities compared to treating each modality in isolation.
 
 ### 1. Core Design Patterns for Fair Fusion
 
@@ -983,7 +983,7 @@ The following patterns shift fusion from static, fixed-weight integration to dyn
 ### 2. Implementation Notes and Optimization
 
 - Pre-Fusion Fairness Audits: Before designing fusion layers, conduct audits on individual modalities to identify existing bias patterns. Establishing fair base representations provides a foundation for fair fusion.
-- Fairness-Aware Optimization: Integrate explicit fairness constraints directly into the fusion optimization objectives to penalize demographic disparities. Adaptive fusion architectures using this approach have reduced disparities by 63% compared to traditional methods.
+- Fairness-Aware Optimization: Integrate explicit fairness constraints directly into the fusion optimization objectives to penalize demographic disparities. Adaptive fusion architectures using this approach can reduce disparities compared to fixed-weight methods.
 - Intersectional Sensitivity: Design fusion mechanisms to be sensitive to cross-modal bias affecting intersectional demographics (e.g., international female applicants) who may face unique combined disadvantages across modalities.
 - Environmental Normalization: Integrate normalization layers that standardize visual and audio inputs (e.g., histogram equalization for lighting) before they reach the fusion point to level the playing field across varied capture conditions.
 
@@ -998,7 +998,7 @@ To validate the implementation of fair fusion mechanisms, the sources recommend 
 
 ### Summary of Impact
 
-By moving beyond generic fairness corrections and targeting the specific mechanisms of modality interaction, organizations can prevent Bias Amplification—where cross-modal interactions reinforce individual biases to create even larger fairness gaps. As demonstrated in university admissions case studies, these specialized fusion strategies can improve cross-modal consistency by 47% while maintaining overall system performance.
+By moving beyond generic fairness corrections and targeting the specific mechanisms of modality interaction, organizations can prevent Bias Amplification—where cross-modal interactions reinforce individual biases to create even larger fairness gaps. In the university admissions example, specialized fusion strategies are expected to improve cross-modal consistency while maintaining overall system performance.
 
 ## Cross-Architecture Reusable Primitives
 

@@ -1,5 +1,7 @@
 # University Admissions System
 
+> **Illustrative scenario.** This case study is a composite example created to demonstrate the playbook. The organisation, data and results are hypothetical.
+
 ## Scenario Context
 
 A leading public university set out to build an AI-based admissions system to process a growing application volume and improve consistency in candidate evaluation. The system analyzed academic records, essays, extracurriculars, recommendation letters, and video interviews to predict student success and assist admissions officers.

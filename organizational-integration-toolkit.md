@@ -54,7 +54,7 @@
 The primary goal is to embed fairness accountability and governance directly into the organizational fabric, ensuring that fairness outcomes are no longer treated as "everyone's responsibility" but no one's specific job. By establishing these frameworks, the toolkit aims to:
 
 - Transform Ephemeral Knowledge into Institutional Memory: It converts implicit fairness rationales and "tribal knowledge" into explicit artifacts, ensuring that the reasoning behind metric selection and trade-offs persists through team transitions.
-- Accelerate Response Times: Research indicates that organizations with robust documentation and structured governance resolve bias issues 3.2 times faster and resolve 63% more concerns without escalation compared to those relying on informal processes.
+- Accelerate Response Times: Robust documentation and structured governance help organizations resolve bias issues faster, and with fewer escalations, than informal processes.
 - Bridge Communication Gaps: It creates a shared language and information layer that connects technical specialists with non-technical stakeholders (such as executives and legal teams), ensuring transparency regarding system capabilities and limitations.
 - Mitigate Risks: Structured governance and documentation reduce regulatory and reputational risks by providing clear audit trails and a foundation for interdisciplinary collaboration.
 
@@ -96,7 +96,7 @@ The toolkit relies on several technical and procedural inputs to populate its fr
 
 ## Implementation Roadmap and Budget (12 weeks)
 
-This **Implementation Roadmap** provides a phased strategy for building an organization-wide fairness infrastructure. By following an incremental approach—starting with foundational roles and piloting on high-risk applications—organizations can achieve 84% of the benefits of comprehensive governance with only 42% of the effort.
+This **Implementation Roadmap** provides a phased strategy for building an organization-wide fairness infrastructure. By following an incremental approach—starting with foundational roles and piloting on high-risk applications—organizations can capture most of the benefits of comprehensive governance with a fraction of the effort.
 
 ### Phase 1: Foundation and Role Alignment (Weeks 1–4)
 
@@ -188,7 +188,7 @@ With these steps, organizations can adopt the toolkit in a way that fits their s
 
 ### Cross-Functional Responsibilities (Integrated Roles)
 
-Fairness is not siloed in technical teams; these responsibilities are embedded into existing functional roles to identify **68% more potential bias issues** prior to deployment.
+Fairness is not siloed in technical teams; these responsibilities are embedded into existing functional roles so that more potential bias issues are identified prior to deployment.
 
 | Position            | Primary Fairness Responsibilities                                                                                                                   |
 | :------------------ | :-------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -291,7 +291,7 @@ The following templates and guidelines provide a structured framework for docume
 ```markdown
 ### Fairness Requirements Documentation Template
 
-**Purpose:** To replace vague goals with specific, testable criteria, increasing the implementation rate of planned fairness features from 31% to **72%**.
+**Purpose:** To replace vague goals with specific, testable criteria, increasing the share of planned fairness features that actually get implemented.
 
 - **Fairness Definitions:** Specific mathematical definitions (e.g., equalized odds) selected for the context.
 - **Protected Attributes:** Explicit identification of relevant demographic dimensions (e.g., race, gender, geography).
@@ -306,7 +306,7 @@ The following templates and guidelines provide a structured framework for docume
 ```markdown
 ### Transparency Framework (Fairness Limitations) Template
 
-**Purpose:** To build sustainable trust by proactively disclosing constraints, which has been shown to reduce customer complaints by **42%**.
+**Purpose:** To build sustainable trust by proactively disclosing constraints, which helps reduce customer complaints.
 
 - **Known Limitations Register:** A formal list of identified fairness constraints.
 - **Performance Boundaries:** Clear communication of specific conditions where fairness guarantees apply—and where they do not.
@@ -318,7 +318,7 @@ The following templates and guidelines provide a structured framework for docume
 ```markdown
 ### Fairness-Enhanced Model Card Template
 
-**Purpose:** To standardize the reporting of fairness properties alongside technical details, reducing model misapplication by **68%**.
+**Purpose:** To standardize the reporting of fairness properties alongside technical details, reducing model misapplication.
 
 - **Performance Disaggregation:** Metrics broken down by demographic groups and **intersectional subgroups**.
 - **Intended Uses & Misuse Risks:** Explicit documentation of where the model is appropriate to use and where it may cause harm.
@@ -337,7 +337,7 @@ To ensure documentation is effective without becoming a bureaucratic burden, tea
 
 ## Fairness Communication Protocols
 
-Effective **Fairness Communication Protocols** are essential for bridging the gap between technical AI teams — who often rely on mathematical definitions—and non-specialist stakeholders who focus on real-world impacts. Organizations implementing these structured protocols report **74% higher stakeholder satisfaction** and **68% better alignment** between technical implementations and business expectations.
+Effective **Fairness Communication Protocols** are essential for bridging the gap between technical AI teams — who often rely on mathematical definitions—and non-specialist stakeholders who focus on real-world impacts. Structured protocols improve stakeholder satisfaction and alignment between technical implementations and business expectations.
 
 The following frameworks and tools provide a structured approach to communicating fairness information effectively.
 
@@ -364,7 +364,7 @@ To ensure shared understanding, communication must be tailored through **Layered
 
 ### 3. Transparency and Limitation Protocols
 
-Communicating what a system *cannot* do is as important as what it can. **Transparent limitation disclosure** has been shown to reduce customer complaints by **42%** and resolve incidents **57% faster**.
+Communicating what a system *cannot* do is as important as what it can. **Transparent limitation disclosure** helps reduce customer complaints and speeds up incident resolution.
 
 - **Frame Limitations as Maturity:** Present acknowledged limitations as a sign of responsible practice rather than a failure.
 - **Pair Limitations with Mitigations:** For every known boundary or uncertainty, explicitly state the monitoring practices or human-in-the-loop overrides used to address it.
@@ -381,7 +381,7 @@ Communication must be a two-way street to maintain institutional trust.
 - **Escalation Paths:** Clearly define how fairness concerns move through the organization—from a developer identifying a bias pattern to the **Fairness Review Board** or executive leadership for trade-off resolutions.
 
 **Expected Outcomes**
-By implementing these protocols, organizations create an "information layer" that connects fairness work across all boundaries. This results in **91% accuracy in stakeholder comprehension** and a **76% decrease in inconsistent fairness descriptions**, ensuring that everyone from the developer to the regulator is aligned on the system's equitable performance.
+By implementing these protocols, organizations create an "information layer" that connects fairness work across all boundaries. This improves stakeholder comprehension and reduces inconsistent fairness descriptions, ensuring that everyone from the developer to the regulator is aligned on the system's equitable performance.
 
 **Structured Approach to Documenting Limitations**
 To transform fairness limitations from buried caveats into actionable insights, organizations should implement the following core components:
@@ -419,7 +419,7 @@ Audience-Specific Layering:
 
 ## Decision Framework
 
-The **Decision Framework Template** provides a structured methodology for classifying fairness decisions, assigning authority, and specifying the documentation required at each stage of the AI lifecycle. By establishing clear decision tiers, organizations can resolve bias issues **63% faster** and ensure that **85% of decisions** occur at the appropriate level rather than causing bottlenecks at the executive layer.
+The **Decision Framework Template** provides a structured methodology for classifying fairness decisions, assigning authority, and specifying the documentation required at each stage of the AI lifecycle. By establishing clear decision tiers, organizations can resolve bias issues faster and ensure that most decisions occur at the appropriate level rather than causing bottlenecks at the executive layer.
 
 ### 1. Decision Classification Model
 
@@ -463,7 +463,7 @@ Applying this template typically yields the following results:
 
 - **Reduced Decision Time:** Average resolution time for fairness issues decreases from **23 days to 6 days**.
 - **Consistency:** Achieving at least **80% consistency** in decisions across similar fairness issues across various departments.
-- **Safety:** Organizations using formal decision records resolve **63% of emergent issues** without needing senior executive intervention.
+- **Safety:** Formal decision records let teams resolve most emergent issues without senior executive intervention.
 
 ## Governance Gate Framework
 
@@ -533,7 +533,7 @@ The following gate definitions provide a structured approach to verification, in
 
 ## Fairness Council
 
-A **Fairness Council** establishes a dedicated governance body with an explicit mandate for oversight, expertise, and cross-functional collaboration regarding AI equity. Organizations with these structured processes resolve bias issues **63% faster** and achieve **42% higher consistency** in fairness decisions compared to ad-hoc approaches.
+A **Fairness Council** establishes a dedicated governance body with an explicit mandate for oversight, expertise, and cross-functional collaboration regarding AI equity. Structured processes help organizations resolve bias issues faster and make fairness decisions more consistently than ad-hoc approaches.
 
 1. Mandate and Purpose
 
@@ -761,7 +761,7 @@ These templates are intentionally “opinionated defaults”: teams can adapt th
 
 ## Metric Selection Framework
 
-This Metric Selection Framework provides a structured approach to transforming abstract fairness principles into measurable, manageable outcomes. Research indicates that organizations utilizing multi-dimensional metric sets identify 64% more fairness issues than those relying on a single measure.
+This Metric Selection Framework provides a structured approach to transforming abstract fairness principles into measurable, manageable outcomes. Multi-dimensional metric sets identify more fairness issues than a single measure.
 
 ### The Fairness Metric Taxonomy
 
@@ -858,7 +858,7 @@ The following sets demonstrate how to apply this framework across different orga
 
 ## Fairness Dashboards
 
-Effective **Fairness Dashboards** transform abstract principles into measurable outcomes, providing visibility into AI performance both at single points in time and across deployment lifecycles. Organizations using systematic monitoring have been found to detect bias drift **79% faster** than those relying on periodic manual evaluations.
+Effective **Fairness Dashboards** transform abstract principles into measurable outcomes, providing visibility into AI performance both at single points in time and across deployment lifecycles. Systematic monitoring detects bias drift sooner than periodic manual evaluations.
 
 ### Stakeholder-Specific Dashboard Mockups
 
@@ -900,11 +900,11 @@ For a dashboard to be actionable, it must be integrated with organizational gove
 - **Accessibility & Privacy:** Implement minimum group size thresholds for reporting intersectional data to balance transparency with **individual privacy protection**.
 
 **Expected Outcomes**
-Implementing these frameworks typically results in a **91% accuracy in stakeholder comprehension** and allows teams to resolve **67% of fairness alerts** at the appropriate organizational level without unnecessary escalation.
+These frameworks improve stakeholder comprehension and let teams resolve most fairness alerts at the appropriate organizational level without unnecessary escalation.
 
 ## Fairness Monitoring Framework
 
-The **Fairness Monitoring Framework** establishes a systematic approach to tracking AI equity performance throughout a system's lifecycle. Unlike traditional monitoring that focuses on technical uptime, this framework proactively identifies **fairness drift**—shifts in model behavior over time due to changing data distributions—allowing organizations to resolve issues up to **79% faster** than periodic manual reviews.
+The **Fairness Monitoring Framework** establishes a systematic approach to tracking AI equity performance throughout a system's lifecycle. Unlike traditional monitoring that focuses on technical uptime, this framework proactively identifies **fairness drift**—shifts in model behavior over time due to changing data distributions—allowing organizations to resolve issues sooner than periodic manual reviews would.
 
 ### I. Fairness Drift Detection Methods
 
@@ -944,4 +944,4 @@ Detection is only effective if it is linked to **mandatory decision triggers** a
 - **Escalation Paths:** Clearly define how fairness concerns move from technical specialists (Tier 3) to department leadership (Tier 2) or executive oversight (Tier 1) based on the alert severity and unresolved status.
 - **Stakeholder Communication:** When a significant drift occurs, use **layered communication** to explain the limitation and its mitigation to non-technical stakeholders, framing the disclosure as a sign of responsible practice rather than failure.
 
-**Expected Outcome:** Organizations implementing this framework can expect to identify **at least 80% of fairness issues** before they are reported by external users or result in customer complaints.
+**Expected Outcome:** Set a target share of fairness issues (e.g. 80%) to be identified internally before external users report them or they result in customer complaints.
