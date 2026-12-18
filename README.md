@@ -1,5 +1,7 @@
 # AI Fairness Implementation Playbook
 
+**Version 1.1** · Part of the AI Fairness Playbook series: [Audit](https://github.com/Trepolia/AI-Fairness-Audit-Playbook) → [Intervention](https://github.com/Trepolia/Fairness-Intervention-Playbook) → Implementation
+
 ## Problem statement
 
 - Challenge: Teams ship AI capabilities quickly, but fairness, safety, privacy, and compliance controls are often bolted on late, owned by “someone else,” and documented inconsistently—creating governance gaps, rework, and audit risk.
@@ -27,7 +29,7 @@ Each component is designed as a workstream with explicit inputs/outputs and a sh
 
 - [Organizational Integration](./organizational-integration-toolkit.md): decision rights, ownership, risk-tiering, stage gates
 - [Regulatory Compliance](./regulatory-compliance-guide.md): obligations-to-controls mapping, artifacts, evidence architecture
-- [Fair AI Scrum](./fair-AI-scrum-toolkit.md): sprint execution templates that generate the required artifacts
+- [Fair AI Scrum](./fair-ai-scrum-toolkit.md): sprint execution templates that generate the required artifacts
 - [Advanced Architecture](./advanced-architecture-cookbook.md): technical control patterns by system type
 
 ---
@@ -37,12 +39,14 @@ Each component is designed as a workstream with explicit inputs/outputs and a sh
 **Objective:**  
 Deploy organization-wide AI fairness and compliance in 90 days, integrating agile delivery, governance, technical controls, and regulatory alignment.
 
-**Estimated Total Cost (First 90 Days):**  includes
+**Budget drivers (first 90 days):** size these to your organisation and number of in-scope AI systems.
 
-- training
-- process integration
-- technical controls
-- compliance operations
+- Training: fairness and compliance training for all delivery teams
+- Process integration: embedding SAFE/FAIR/DoD templates, ceremonies and stage gates
+- Technical controls: fairness testing, monitoring and architecture-specific mitigations
+- Compliance operations: evidence collection, documentation and periodic reassessment
+
+See the budget sections of the [Organizational Integration Toolkit](./organizational-integration-toolkit.md#implementation-roadmap-and-budget-12-weeks) and the [Regulatory Compliance Guide](./regulatory-compliance-guide.md#implementation-roadmap-and-budget) for phase-by-phase allocation.
 
 **Top 3 Risks:**  
 
@@ -177,3 +181,15 @@ How it contributes:
 - Makes “audit-ready” concrete: what to produce, when, and how to store it
 - Creates repeatable compliance operations and reduces interpretation variance
 - Feeds monitoring and reassessment into governance and delivery backlogs
+
+## Worked example
+
+[University admissions case study](./case-study.md): an illustrative scenario showing how the four components work together.
+
+## Disclaimer
+
+This playbook is a practical methodology, not legal advice. Regulatory references were last reviewed in December 2026; confirm how they apply to your system with qualified counsel. Figures in examples and case studies are illustrative unless a source is cited.
+
+## License
+
+Licensed under [CC BY-NC 4.0](./LICENSE). See [CHANGELOG](./CHANGELOG.md) for version history.

@@ -244,7 +244,7 @@ This roadmap provides a phased, iterative approach to implementing Fair AI Scrum
 - **Document Decisions**: Maintain fairness decision records for accountability
 - **Embrace Iteration**: View implementation as a marathon requiring continuous adaptation
 
-This roadmap draws from the university admissions case study, where teams successfully reduced fairness disparities from 18-22% to 3-4% while improving process efficiency and stakeholder understanding.
+This roadmap draws from the illustrative [university admissions case study](./case-study.md), in which the team reduces fairness disparities from roughly 18–22% to 3–4% while improving process efficiency and stakeholder understanding.
 
 ## Modified Scrum Artifacts
 
@@ -411,7 +411,7 @@ The impact of sprint backlog to ceremonies
 |                                     | Task Taxonomy                                                                          | Backlog prioritization                                                                                                                                                                                                                                                                                            |
 | ----------------------------------- | -------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Backlog Refinment                   | Helps product owners identify necessary fairness tasks.                                | Features with high Harm Severity or Regulatory Exposure are weighted more heavily. This ensures that high-risk items receive attention when resources are most abundant, rather than being squeezed into "if we have time" categories at the end of a cycle.                                                      |
-| [Sprint Planning](#sprint-planning) | Transforming vague fairness goals into specific, estimable, and verifiable work items. | The application’s risk profile directly determines resource allocation. High-risk systems (such as those for hiring or admissions) typically require 15% to 30% of sprint capacity to be reserved specifically for fairness tasks like bias auditing and mitigation implementation.                               |
+| [Sprint Planning](#sprint-planning) | Transforming vague fairness goals into specific, estimable, and verifiable work items. | The application’s risk profile directly determines resource allocation. As a suggested starting point, high-risk systems (such as those for hiring or admissions) reserve 15% to 30% of sprint capacity to be reserved specifically for fairness tasks like bias auditing and mitigation implementation.                               |
 | Daily Scrum                         | Provides clear task definitions that teams can track                                   | It guides daily prioritization decisions when conflicts arise. Risk assessment informs the placement of mid-sprint fairness checkpoints. Based on the identified risks, teams schedule specific validation points — such as Data Pipeline Validations or Model Training Reviews — to catch emerging issues early. |
 
 #### Fairness Task Taxonomy
@@ -451,7 +451,7 @@ These tasks act as quality gates ensuring features meet equity standards before 
 
 ## Strategic Planning Principles
 * **Capacity Allocation**: Reserve 15-30% of total sprint capacity specifically for these fairness tasks to prevent them from being deprioritized under pressure.
-* **Avoid Underestimation**: Teams typically underestimate fairness work by 40-60%; start with higher allocations (25-30%) and adjust based on sprint data.
+* **Avoid Underestimation**: Teams new to fairness work often underestimate the effort; start with higher allocations (25-30%) and adjust based on sprint data.
 * **Distributed Accountability**: Assign fairness responsibilities across the entire Scrum team (e.g., Developers, Data Scientists, Product Owners) rather than siloing them to a single expert.
 ```
 
@@ -471,7 +471,7 @@ Strategic Benefits and Early Detection
 
 The primary goal of risk assessment during refinement is to "shift fairness left" in the development lifecycle. Sources note that this proactive evaluation provides several quantifiable benefits:
 
-- Early Issue Identification: Teams using fairness-enhanced planning identify 76% more potential bias issues before coding begins compared to those using standard functional planning.
+- Early Issue Identification: Fairness-enhanced planning surfaces more potential bias issues before coding begins than standard functional planning.
 - Reduced Remediation Costs: By identifying risks during the design phase, teams avoid the "fairness debt" that occurs when bias is discovered during final testing, when fixes are 2x to 5x more expensive and often rushed.
 - Accountability and Focus: The assessment provides a "monitoring focus" for the entire team, assigning clear responsibilities and ensuring that fairness-related blockers are escalated through a defined protocol.
 
@@ -485,11 +485,11 @@ Standard ceremonies are modified to create a rhythm of fairness activities throu
 | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
 | Meetings focus: Story Points and team capacity planning | + structured fairness discussion points <br> + Capacity reserves <br> + Role-specific responsibilities. |
 
-By integrating fairness at the planning stage, teams can detect up to 76% more potential bias issues before coding even begins.
+By integrating fairness at the planning stage, teams can detect more potential bias issues before coding even begins.
 
 #### Fairness Capacity Allocation Model
 
-Provides a structured framework for reserving dedicated sprint resources for equity work. Rather than treating fairness as an optional "if we have time" activity, this model establishes it as a non-negotiable investment in quality and risk reduction, typically ranging from 15% to 30% of total sprint capacity.
+Provides a structured framework for reserving dedicated sprint resources for equity work. Rather than treating fairness as an optional "if we have time" activity, this model establishes it as a non-negotiable investment in quality and risk reduction, with a suggested starting range of 15% to 30% of total sprint capacity.
 
 I. Fairness Capacity Allocation Decision Guide
 
@@ -511,7 +511,7 @@ Application Risk Profile
 
 Team Maturity and Capability
 
-- The Underestimation Buffer: Teams new to fairness work frequently underestimate the effort required by 40–60%. To counter this, "low maturity" teams should start at the higher end of the reference range (25–30%) and adjust based on data from completed sprints.
+- The Underestimation Buffer: Teams new to fairness work frequently underestimate the effort required. To counter this, "low maturity" teams should start at the higher end of the reference range (25–30%) and adjust based on data from completed sprints.
 - Maturity Growth: As teams implement structured Fairness Improvement Cycles, their "fairness capability ratings" increase, allowing for more efficient execution over time.
 - Shared Responsibility: Mature teams distribute fairness tasks across all roles rather than siloing them to a single specialist, which improves consistency and prevents bottlenecks.
 
@@ -723,7 +723,7 @@ Plain-Language Translation Guide
 
 Fairness Debt refers to unresolved bias issues or shortcuts taken to meet deadlines.
 
-- The 40-60% Warning: Teams consistently underestimate the effort required for fairness work by 40-60%. Stakeholders must be warned that reported debt likely represents a significant future resource requirement.
+- The Underestimation Warning: Teams often underestimate the effort required for fairness work. Stakeholders must be warned that reported debt likely represents a significant future resource requirement.
 - Non-Negotiable Blockers: High-severity debt must be documented as a "production blocker" that stays at the top of the next sprint backlog until the defined parity thresholds are met.
 
 Model Limitations & Side Effects Disclosure
@@ -906,7 +906,7 @@ To ensure these responsibilities are clear and actionable, use:
 
 **Hybrid Specialist Model:** A hybrid model often works best—distributing core responsibilities (like documentation and testing) to all developers while leveraging specialists for complex tasks like intersectional analysis or designing bias mitigation.
 
-To clarify fairness accountabilities and ensure equity does not "fall through the organizational gaps," the Fair AI Scrum Toolkit establishes clear, role-based responsibilities. By distributing these tasks across the entire Scrum team rather than siloing them with a single specialist, teams implement fairness interventions 2.4 times more consistently.
+To clarify fairness accountabilities and ensure equity does not "fall through the organizational gaps," the Fair AI Scrum Toolkit establishes clear, role-based responsibilities. By distributing these tasks across the entire Scrum team rather than siloing them with a single specialist, teams implement fairness interventions more consistently.
 
 #### Fairness RACI Matrix
 
